@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+@theme {
+  --color-luxury-black: #050505;       /* Deep charcoal black */
+  --color-luxury-dark: #0b0806;        /* Rich espresso brown */
+  --color-luxury-charcoal: #121212;    /* Sleek charcoal */
+  --color-luxury-gold: #d4af37;        /* Warm gold accent */
+  --color-luxury-goldLight: #f3e5ab;   /* Soft gold hover */
+  --color-luxury-cream: #fcfaf2;       /* Soft cream typography */
+  --color-luxury-amber: #f5a623;       /* Ambient amber lighting tones */
+  --color-luxury-amberMuted: rgba(245, 166, 35, 0.1);
+
+  --font-serif: "Instrument Serif", Georgia, serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: #050505;
+    color: #fcfaf2;
+    font-family: "Inter", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: "Instrument Serif", Georgia, serif;
+    letter-spacing: 0.025em;
+    color: #fcfaf2;
+  }
+}
+
+/* Glassmorphism Styles */
+.glassmorphism {
+  background: rgba(11, 8, 6, 0.45);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(212, 175, 55, 0.08);
+}
+
+.glassmorphism-light {
+  background: rgba(252, 250, 242, 0.02);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(252, 250, 242, 0.05);
+}
+
+.glassmorphism-gold {
+  background: rgba(16, 12, 9, 0.65);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(212, 175, 55, 0.15);
+}
+
+/* Ambient Amber Glowing Effects */
+.ambient-amber-glow {
+  position: absolute;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(245, 166, 35, 0.12) 0%, rgba(245, 166, 35, 0) 70%);
+  filter: blur(60px);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.ambient-gold-glow {
+  position: absolute;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(212, 175, 55, 0.08) 0%, rgba(212, 175, 55, 0) 70%);
+  filter: blur(50px);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Premium Fine-Dining Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+::-webkit-scrollbar-thumb {
+  background: #1c1713;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #d4af37;
+}
+
+/* Luxury Editorial Fonts Styling */
+.text-stroke-gold {
+  -webkit-text-stroke: 1px rgba(212, 175, 55, 0.2);
+  color: transparent;
+}
+
+.text-stroke-gold-solid {
+  -webkit-text-stroke: 1px rgba(212, 175, 55, 0.4);
+}
+
+/* Grid Overlay similar to Warhol Arts & premium boutique platforms */
+.grid-bg-overlay {
+  background-image: 
+    linear-gradient(rgba(212, 175, 55, 0.015) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(212, 175, 55, 0.015) 1px, transparent 1px);
+  background-size: 100px 100px;
+}
+
+/* Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+}

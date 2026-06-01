@@ -1,0 +1,6 @@
+loaded_h_0(function(_){var window=this;
+_.v("RuUrcf");
+_.dg(_.yza,class extends _.po{static Ta(){return{service:{Ge:_.Dr}}}constructor(a){super();this.Nd=a.service.Ge}execute(a){var b={};_.vc(a,(c,d)=>{var e=c.wr.getInstance(c.Sv),f;if((f=c.metadata)==null?0:f.xx)for(let g of c.metadata.xx)e=e.Xy(g.key,g.value);b[d]=this.Nd.fetch(e)});return b}});
+_.x();
+});
+// Google Inc.

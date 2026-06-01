@@ -1,0 +1,22 @@
+loaded_h_0(function(_){var window=this;
+_.bbs=_.y("g5dM4c",[]);
+_.v("g5dM4c");
+var WSt=function(a){if(!a.oa){let c=_.mm(a.getRoot().getData("lfId"));a.oa=new _.VEq(c,a.getRoot().hb(),0);a.oa.swr(_.MEq(a.oa.id))}var b;(b=a.oa)==null||b.e()},XSt=class extends _.fs{static Ta(){return{}}constructor(a){super(a.Oa);this.Ba=this.Ja("sq8v5e");this.Na=this.Ja("hCkP9");this.Ca=this.Ja("NxUsVe");this.oa=null;this.Aa=!1;this.Ea();a=this.getRoot().el().querySelector("mark");_.ra()&&a&&a.addEventListener("animationstart",()=>{this.Aa=!0});_.nm(this.getRoot().getData("lfId"),"")!==""&&_.cs(this).listen(document.body,
+"keydown",b=>{var c;if(((c=b.Xg)==null?void 0:c.key)==="Escape"){let d;(d=this.oa)==null||d.c()}})}Da(a,b=!0){_.nm(this.getRoot().getData("lfId"),"")!==""&&WSt(this);var c=this.Ba.hb(),d=c.parentElement;_.nm(this.getRoot().getData("collapsed"),"")==="1"&&d&&(b||(d.style.transition="none"),d.style.height=`${d.offsetHeight}px`,window.requestAnimationFrame(()=>{d.style.height=`${c==null?void 0:c.offsetHeight}px`;this.getRoot().setData("collapsed","");(0,_.fo)(()=>{d.style.height="";this.trigger("YTEvfe",
+this.Ca)},150)}),this.trigger("vrOk3"),b&&!_.pEq&&_.Fv(this.Ca.hb()),_.jEq(c,{setFocus:!0}),_.pEq&&_.oEq(this.Ba.hb(),b?this.Ca.hb():null))}La(){var a;(a=this.getRoot().el().querySelector('[data-xid="aQR2uf"]'))==null||a.dispatchEvent(new _.ELt)}Ea(){(0,_.fo)(()=>{_.QSt(this.Ba,this.Ma.bind(this))},0)}Ma(){var a=this.Ba.hb(),b=a.parentElement;if(b){var c=a.offsetHeight;b=b.offsetHeight;var d=this.Na.hb().offsetHeight;_.iEq(a,b-60);c<b+d&&this.Da(void 0,!1)}}Ha(){var a=this.getRoot().el().querySelector("mark");
+_.ra()&&a&&!this.Aa?(a.style.animation="initial",a.offsetHeight,a.style.animation=""):this.Aa&&(this.Aa=!1)}};XSt.prototype.$wa$ypKXyb=function(){return this.Ha};XSt.prototype.$wa$khKrVb=function(){return this.Ea};XSt.prototype.$wa$Us8Dve=function(){return this.La};XSt.prototype.$wa$CHDxl=function(){return this.Da};_.hs(_.bbs,XSt);
+_.x();
+_.hEo=_.y("qzpJXc",[_.Iyo]);
+_.v("qzpJXc");
+_.hs(_.hEo,class extends _.fs{static Ta(){return{model:{bA:_.Nyo}}}constructor(a){super(a.Oa);a.model.bA.s$a(b=>{b.state===1?(this.getRoot().show(),_.Ev([new _.Zn(this.getRoot().el(),"show")])):(this.getRoot().hide(),_.Ev([new _.Zn(this.getRoot().el(),"hide")]))})}});
+_.x();
+_.oAo=_.y("oFYokc",[_.Xq,_.Iyo]);
+_.eAo=function(a){a=Array.from(a.querySelectorAll("img[data-src]"));for(let b of a)if(a=b.getAttribute("data-src"))b.src=a,b.removeAttribute("data-src")};
+_.v("oFYokc");
+var pAo=function(a,b){a.Oe.close(a.getRoot().hb());var c;(c=a.bA.Ea)==null||c.classList.remove("fyKGPc");var d=[];a.Ja("Z3saHd").children().each(g=>{d.push(new _.Zn(g,"hide"))});var e,f;_.Ev(d,{triggerElement:(f=(e=b.c5)==null?void 0:e.el())!=null?f:void 0})},sAo=function(a,b,c){var d=b.g$a,e=b.c5;b=b.Lca;for(var f=a.Ja("Z3saHd").hb(),g=[],h=f.lastElementChild;h;)f.removeChild(h),g.push(new _.Zn(h,"hide")),h=f.lastElementChild;for(let k of d)g.push(new _.Zn(k.html,"show")),f.appendChild(k.html);_.eAo(f);
+(c==null?void 0:c.state)!==1&&qAo(a);if(b!=="N5sdyd"){let k;(k=a.bA.Ea)==null||k.classList.add("fyKGPc")}f.style.visibility="hidden";rAo(a,a.getRoot().hb(),()=>{try{a.bA.Ba()}catch(k){}return!0}).then(()=>{f.scrollTo(0,0);f.style.visibility=""});_.Ev(g,{triggerElement:e==null?void 0:e.el()})},qAo=async function(a){var b=(0,_.Uf)(),c=b();b=b(1);try{a.Oe.closeAllForPageTransition&&(b(await c(a.Oe.closeAllForPageTransition()))||_.ef(Error("Mr"))),document.body.dispatchEvent(new KeyboardEvent("keydown",
+{keyCode:27,key:"Escape"}))}finally{c()}},rAo=function(a,b,c){c=_.gv(_.hv(_.nv(_.fv(new _.ov,2,{stack:[6]}),1),[2]),c);var d=b.querySelector('[jsname="nJC9Vc"]');d&&_.AUb(c,d);return a.Oe.open(b,c)};
+_.hs(_.oAo,class extends _.fs{static Ta(){return{service:{Oe:_.bv},model:{bA:_.Nyo}}}constructor(a){super(a.Oa);this.oa=!0;this.Oe=a.service.Oe;this.bA=a.model.bA;this.bA.s$a((b,c)=>{this.onStateChange(b,c)})}onStateChange(a,b){a.state===0?pAo(this,a):(sAo(this,a,b),this.oa&&(this.oa=!1,this.trigger("d1Ff8d"),this.trigger("UMUdI")))}});
+_.x();
+});
+// Google Inc.

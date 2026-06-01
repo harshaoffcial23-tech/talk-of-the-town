@@ -252,7 +252,7 @@ ${formData.requests ? `• Special Requests: ${formData.requests}` : ""}`;
               {/* Clever CSS Filters invert(90%) hue-rotate(180deg) contrast(120%) to dark-theme Google maps */}
               <iframe
                 title="TOT Talk of the Town Google Maps Location"
-                src="https://www.google.com/maps/embed/v1/place?q=place_id:ChIJx54Ur7CTyzsR308Qw7plpIk&key=AIzaSyCwhlJKJiSztyGhz8ORWtd7TvPFe4y00DE"
+                src="https://maps.google.com/maps?q=APGOs%20Coop%20HSG%20Society,%20Hafeezpet,%20Hyderabad,%20Telangana%20500049&t=&z=16&ie=UTF8&iwloc=&output=embed"
                 width="100%"
                 height="100%"
                 style={{

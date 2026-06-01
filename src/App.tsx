@@ -185,9 +185,15 @@ const App: React.FC = () => {
               <div className="max-w-7xl mx-auto px-6 sm:px-8 mt-12 pt-8 border-t border-white/5 relative z-10 flex flex-col sm:flex-row items-center justify-between gap-4 font-sans text-[10px] uppercase tracking-widest text-luxury-cream/40">
                 <p>© {new Date().getFullYear()} TOT Talk of the Town. All rights reserved.</p>
                 <p className="flex items-center gap-1.5">
-                  <span>Designed in Michelin Spirit</span>
-                  <span className="w-1 h-1 rounded-full bg-luxury-gold" />
-                  <span>Built by Antigravity AI</span>
+                  <span>Designed & Built by</span>
+                  <a
+                    href="https://harshavardhan-beta.vercel.app/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-luxury-gold hover:text-luxury-cream transition-colors duration-300 font-bold hover:underline"
+                  >
+                    M Harshavardhan
+                  </a>
                 </p>
               </div>
 
